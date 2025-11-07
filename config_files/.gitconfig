@@ -1,0 +1,5 @@
+[url "git@github.com:"]
+	insteadOf = github:
+[user]
+	name = Sachin Jogi
+	email = sachinjogi@users.noreply.github.com
